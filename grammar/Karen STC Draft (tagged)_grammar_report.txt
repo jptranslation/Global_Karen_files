@@ -1,0 +1,262 @@
+Grammar report: Karen STC Draft (tagged).txt
+2135 sentences checked, 52 to look at
+
+Line 4  [G7] Check: ဒ် (like / as) has no အသိး
+   Found:    ဒ်တၢ်သိၣ်လိလၢအ
+   Expected: ဒ် … အသိး (like …) / ဒ်သိး … (so that …)
+   Sentence: ကစၢ်ယွၤပာ်တၢ်တဖၣ်အံၤ လၢပှၤကညီအဘျုးအဂီၢ်, ဒ်တၢ်သိၣ်လိလၢအလိၣ်ဘၣ်ဝဲတခါ လၢကစၢ်ယွၤအတၢ်တိာ်ပာ်အပူၤလီၤ.
+
+Line 6  [G1] Check: Sentence has no closing word
+   Found:    လၢနမဲာ်ညါ
+   Expected: statement: လီၤ · negative: ဘၣ် · what/who/how question: လဲၣ် · yes/no question: ဧါ · command: တက့ၢ် · don't: တဂ့ၤ · already done: လံ
+   Sentence: န့ၣ်, ကစၢ်ယွၤစံးဆၢအီၤ, ယကဒုးလဲၤပူၤကွံာ်ယတၢ်ဂ့ၤခဲလၢာ်လၢနမဲာ်ညါ.
+
+Line 7  [G7] Check: ဒ် (like / as) has no အသိး
+   Found:    ဒ်ပှၤလၢအကွၢ်
+   Expected: ဒ် … အသိး (like …) / ဒ်သိး … (so that …)
+   Sentence: အဝဲဒုးနဲၣ်ပှၤတ့လီၤတၢ်တဂၤ ဒ်ပှၤလၢအကွၢ်ဟုၣ်ကွၢ်စုာ်ပှၤကညီတနဲးနဲး, လၢကဃုထံၣ်န့ၢ်အတၢ်ကမၣ်ဒီးတၢ်မၤကမၣ်တဖၣ် ဒီးကစံၣ်ညီၣ်ဘၣ်အဝဲသ့ၣ်န့ၣ်လီၤ.
+
+Line 9  [G1] Check: Sentence has no closing word
+   Found:    အၢမၤနးအီၤ
+   Expected: statement: လီၤ · negative: ဘၣ် · what/who/how question: လဲၣ် · yes/no question: ဧါ · command: တက့ၢ် · don't: တဂ့ၤ · already done: လံ
+   Sentence: မၢလီၤယၤဒ်သိးယကမၤဘျါက့ၤပှၤအသူၣ်ကၢ်အသးလီၤ, ဒ်သိးယကကိးထီၣ်တၢ်ထူၣ်ဖျဲးလၢပှၤဘၣ်တၢ်မၢကဲကုၢ်အဂီၢ်, ဒီးတၢ်ထံၣ်ထီၣ်က့ၤလၢပှၤမဲာ်ဘျီၣ်အဂီၢ်, ဒ်သိးယကပျၢ်ပှၤလၢအဘၣ်တၢ်မၤအၢမၤနးအီၤ.
+
+Line 9  [G6] Check: Place or reason word has no လၢ / ဆူ / ဖဲ before it
+   Found:    ဒီဖျၢၣ်ညါအပူၤ
+   Expected: လၢ (in, on, from), ဆူ (to, into) or ဖဲ (at) … အပူၤ
+   Sentence: သဝီဒီဖျၢၣ်ညါအပူၤတၢ်ဟီၣ်တၢ်ယၢၤလၢတၢ်ဆူးတၢ်ဆါအဃိ, တအိၣ်လၢၤဘၣ်.
+
+Line 10  [G7] Check: ဒ် (like / as) has no အသိး
+   Found:    ဒ်ယွၤအလုၢ်အလၢ်
+   Expected: ဒ် … အသိး (like …) / ဒ်သိး … (so that …)
+   Sentence: အဝဲအိၣ်မူဒ်ယွၤအလုၢ်အလၢ်အကဟုကညီၢ်ကိးဆၢကတီၢ်ဒဲး, သနာ်က့, လၢတၢ်သးကပုာ်လုးအါကတၢၢ်အပူၤ, အဝဲစူၤလီၤအသး ဒီးပာ်ကဲယွၤအဟံၣ်ဖိဃီဖိကိးဂၤဒဲးန့ၣ်လီၤ.
+
+Line 18  [G1] Check: Sentence has no closing word
+   Found:    အဖိတဖၣ်
+   Expected: statement: လီၤ · negative: ဘၣ် · what/who/how question: လဲၣ် · yes/no question: ဧါ · command: တက့ၢ် · don't: တဂ့ၤ · already done: လံ
+   Sentence: မူခိၣ်စီၤပၤအဖိတဖၣ်!
+
+Line 18  [G1] Check: Sentence has no closing word
+   Found:    ဒိၣ်အပှ့ၤဒိၣ်
+   Expected: statement: လီၤ · negative: ဘၣ် · what/who/how question: လဲၣ် · yes/no question: ဧါ · command: တက့ၢ် · don't: တဂ့ၤ · already done: လံ
+   Sentence: တၢ်အၢၣ်လီၤလၢအလုၢ်ဒိၣ်အပှ့ၤဒိၣ်!
+
+Line 18  [G1] Check: Sentence has no closing word
+   Found:    သးဒီဖျၢၣ်ညါ
+   Expected: statement: လီၤ · negative: ဘၣ် · what/who/how question: လဲၣ် · yes/no question: ဧါ · command: တက့ၢ် · don't: တဂ့ၤ · already done: လံ
+   Sentence: တၢ်ဂ့ၢ်လၢပကြၢးဆိကမိၣ်ထံအီၤလၢပသးဒီဖျၢၣ်ညါ!
+
+Line 18  [G1] Check: Sentence has no closing word
+   Found:    အီၤဘၣ်အဂီၢ်
+   Expected: statement: လီၤ · negative: ဘၣ် · what/who/how question: လဲၣ် · yes/no question: ဧါ · command: တက့ၢ် · don't: တဂ့ၤ · already done: လံ
+   Sentence: ကစၢ်ယွၤအတၢ်အဲၣ်တၢ်ကွံလၢတၢ်ထဲသိးဒီးအီၤတအိၣ်ဘၣ် လၢဟီၣ်ခိၣ်လၢအတအဲၣ်ဆၢအီၤဘၣ်အဂီၢ်!
+
+Line 25  [G7] Check: ဒ် (like / as) has no အသိး
+   Found:    ဒ်အစးထီၣ်လၢအမံ
+   Expected: ဒ် … အသိး (like …) / ဒ်သိး … (so that …)
+   Sentence: ဒီးကွၢ်ကွၢ်, ဃီဖးဒိၣ်တဆိ ဖျါဒ်အစးထီၣ်လၢအမံနီၤအလီၢ် ဒီးထီၣ်ဘးတုၤလၢမူခိၣ်အပဲတရီန့ၣ်လီၤ.
+
+Line 33  [G1] Check: Sentence has no closing word
+   Found:    လီၤက့ၤသုသး
+   Expected: statement: လီၤ · negative: ဘၣ် · what/who/how question: လဲၣ် · yes/no question: ဧါ · command: တက့ၢ် · don't: တဂ့ၤ · already done: လံ
+   Sentence: စီၤပ့းတရူးအတၢ်စံးဆၢအတၢ်ကတိၤဆိကတၢၢ်န့ၣ်မ့ၢ်, သ့ၣ်နီၣ်ပီၢ်ယၢ်လီၤက့ၤသုသး.
+
+Line 33  [G1] Check: Sentence has no closing word
+   Found:    ဘၣ်တၢ်တြူာ်ကွံာ်
+   Expected: statement: လီၤ · negative: ဘၣ် · what/who/how question: လဲၣ် · yes/no question: ဧါ · command: တက့ၢ် · don't: တဂ့ၤ · already done: လံ
+   Sentence: အဂၤတဘျီ လၢခံစှၤသီန့ၣ်, အစံးဝဲဒၣ်, သ့ၣ်နီၣ်ပီၢ်ယၢ်လီၤက့ၤသုသး, ဒီးဃၣ်လိၤက့ၤသုသးတက့ၢ်, ဒ်သိးသုတၢ်ဒဲးဘးကဘၣ်တၢ်တြူာ်ကွံာ်.
+
+Line 35  [G1] Check: Sentence has no closing word
+   Found:    လၢခိဒၣ်လဲာ်
+   Expected: statement: လီၤ · negative: ဘၣ် · what/who/how question: လဲၣ် · yes/no question: ဧါ · command: တက့ၢ် · don't: တဂ့ၤ · already done: လံ
+   Sentence: ပှၤဂီၢ်မုၢ်တဖၣ်သးအုးလၢအမၤတၢ်ဒဲးဘးအဃိ ဒီးလဲလိာ်အတၢ်အိၣ်မူလၢခိဒၣ်လဲာ်.
+
+Line 55  [G7] Check: ဒ် (like / as) has no အသိး
+   Found:    ဒ်ပှၤဂၤဘၣ်အဃိ
+   Expected: ဒ် … အသိး (like …) / ဒ်သိး … (so that …)
+   Sentence: ဒီးကစၢ်ယ့ၣ်ၡူးစံးတၢ်ဘၣ်ဃးဒီးပှၤဖၤရံၤၡဲတဂၤ, လၢအစံးလီၤအသးလၢအမ့ၢ်ပှၤတီပှၤလိၤဒီး, စံးဘျုးစံးဖှိၣ်ကစၢ်ယွၤလၢအတမ့ၢ်ဒ်ပှၤဂၤဘၣ်အဃိန့ၣ်လီၤ.
+
+Line 62  [G8] Check: Question word but no လဲၣ်
+   Found:    ဖဲလဲၣ်
+   Expected: a question word is closed by လဲၣ်
+   Sentence: အဝဲသ့ၣ်မၤအိၣ်ဂၢၢ်က့ၤအသးလၢ, အဝဲသ့ၣ်မ့ၢ်အဲၣ်ဒိးလဲလိာ်အသးဖဲလဲၣ်အကတီၢ်ဒီး, ကလဲလိာ်သ့ဒၣ်ဝဲလီၤ.
+
+Line 65  [G8] Check: Question word but no လဲၣ်
+   Found:    မနုၤ
+   Expected: a question word is closed by လဲၣ်
+   Sentence: ကစၢ်ယွၤသ့ၣ်ညါဝဲလၢပမၤတၢ်လၢမနုၤအဃိ, ဒီးသ့ၣ်ညါဒၣ်ဝဲပသးအတၢ်ဆိကမိၣ်, ဒီးအတၢ်ကူၣ်တဖၣ်န့ၣ်လီၤ.
+
+Line 65  [G6] Check: Place or reason word has no လၢ / ဆူ / ဖဲ before it
+   Found:    ထီၣ်နသးအပူၤ
+   Expected: လၢ (in, on, from), ဆူ (to, into) or ဖဲ (at) … အပူၤ
+   Sentence: ဒ်စီၤဒၤဝံးအသိး, အိးထီၣ်နသးအပူၤခဲလၢာ်လၢကစၢ်ယွၤလၢအထံၣ်တၢ်ကိးမံၤဒဲးအမဲာ်ညါ, ဒီးကိးထီၣ်လၢယွၤဒ်အံၤ, ကစၢ်ဧၢ, ဃုကွၢ်ယၤ, ဒီးသ့ၣ်ညါယသးတက့ၢ်.
+
+Line 68  [G1] Check: Sentence has no closing word
+   Found:    ကစၢ်ဒၣ်ဝဲ
+   Expected: statement: လီၤ · negative: ဘၣ် · what/who/how question: လဲၣ် · yes/no question: ဧါ · command: တက့ၢ် · don't: တဂ့ၤ · already done: လံ
+   Sentence: ယွၤအိၣ်လၢခရံာ်အပူၤဒီး, မၤဘၣ်လိာ်က့ၤဟီၣ်ခိၣ်ဒီးအကစၢ်ဒၣ်ဝဲ.
+
+Line 69  [G1] Check: Sentence has no closing word
+   Found:    တၢ်ဒဲးဘးဖိ
+   Expected: statement: လီၤ · negative: ဘၣ် · what/who/how question: လဲၣ် · yes/no question: ဧါ · command: တက့ၢ် · don't: တဂ့ၤ · already done: လံ
+   Sentence: ဘၣ်ဆၣ်, တဲဘၣ်နဒုၣ်နဒါလၢ, ယ့ၣ်ၡူးခရံာ်ဟဲလီၤလၢဟီၣ်ခိၣ်ချၢ, ဒ်သိးအကအုၣ်က့ၤခီၣ်က့ၤပှၤတၢ်ဒဲးဘးဖိ.
+
+Line 73  [G6] Check: Place or reason word has no လၢ / ဆူ / ဖဲ before it
+   Found:    ခရံာ်အမဲာ်ညါ
+   Expected: လၢ (in, on, from), ဆူ (to, into) or ဖဲ (at) … အမဲာ်ညါ
+   Sentence: ပဆှၢထီၣ်တၢ်ဂ့ၢ်အဝဲအံၤဆူပှၤလၢအအိၣ်လၢကစၢ်ယွၤဒီးပှၤကညီအဘၢၣ်စၢၤ, ပပှၤလုၢ်တၢ်အခိၣ်ဖးဒိၣ်နီၢ်နီၢ်ထဲတဂၤဧိၤ, ကစၢ်ယ့ၣ်ၡူးခရံာ်အမဲာ်ညါလီၤ.
+
+Line 99  [G1] Check: Sentence has no closing word
+   Found:    ပာ်လၢသုပူၤ
+   Expected: statement: လီၤ · negative: ဘၣ် · what/who/how question: လဲၣ် · yes/no question: ဧါ · command: တက့ၢ် · don't: တဂ့ၤ · already done: လံ
+   Sentence: ဒီးယကဟ့ၣ်လီၤသုသးသီ, ဒီးသုသးဆိကမိၣ်တၢ်အသီယကပာ်လၢသုပူၤ.
+
+Line 103  [G1] Check: Sentence has no closing word
+   Found:    ဒ်န့ၣ်နီၢ်နီၢ်
+   Expected: statement: လီၤ · negative: ဘၣ် · what/who/how question: လဲၣ် · yes/no question: ဧါ · command: တက့ၢ် · don't: တဂ့ၤ · already done: လံ
+   Sentence: တၢ်န့ၣ်မ့ၢ်ဝဲဒ်န့ၣ်နီၢ်နီၢ်.
+
+Line 108  [G6] Check: Place or reason word has no လၢ / ဆူ / ဖဲ before it
+   Found:    တၢ်အံၤအပူၤ
+   Expected: လၢ (in, on, from), ဆူ (to, into) or ဖဲ (at) … အပူၤ
+   Sentence: တၢ်အံၤအပူၤ, ပှၤအကထိတဖၣ်ကမၣ်ဝဲလီၤ.
+
+Line 114  [G1] Check: Sentence has no closing word
+   Found:    ပတၢ်ကမၣ်
+   Expected: statement: လီၤ · negative: ဘၣ် · what/who/how question: လဲၣ် · yes/no question: ဧါ · command: တက့ၢ် · don't: တဂ့ၤ · already done: လံ
+   Sentence: ပအိၣ်ဒီးတၢ်ပှ့ၤက့ၤပှၤလၢအသွံၣ်, တၢ်ပျၢ်ပတၢ်ကမၣ်.
+
+Line 120  [G1] Check: Sentence has no closing word
+   Found:    သူၣ်ဘှီၣ်သးဘှီၣ်
+   Expected: statement: လီၤ · negative: ဘၣ် · what/who/how question: လဲၣ် · yes/no question: ဧါ · command: တက့ၢ် · don't: တဂ့ၤ · already done: လံ
+   Sentence: မ့မ့ၢ်အဝဲသ့ၣ်ဃု, တၢ်လၢအပှၤလၢညါဘၣ်ဃးဒီးပသး, တၢ်လၢအတအုၣ်သံကျၣ်သံဘၣ်, ဒီးအတၢ်သူၣ်စူၤသးစူၤ, ဒီးတၢ်သူၣ်ဘှီၣ်သးဘှီၣ်.
+
+Line 126  [G1] Check: Sentence has no closing word
+   Found:    အသးအလိၤ
+   Expected: statement: လီၤ · negative: ဘၣ် · what/who/how question: လဲၣ် · yes/no question: ဧါ · command: တက့ၢ် · don't: တဂ့ၤ · already done: လံ
+   Sentence: ဖဲတၢ်အဲၣ်တၢ်ကွံအကံၢ်အဘိ, ဘၣ်တၢ်ပာ်လီၤအီၤလၢပှၤသးပူၤ, ဒီးဖဲပှၤကညီဘၣ်တၢ်မၤသီထီၣ်က့ၤအီၤ, ဒ်ပှၤလၢအတ့လီၤအီၤတဂၤအက့ၢ်အဂီၤအသိးအခါ, တၢ်အၢၣ်လီၤအီလီၤအသီ, ကလၢထီၣ်ပှဲၤထီၣ်ဝဲ, ဒ်အံၤ,   ယကပာ်လီၤယတၢ်သိၣ်တၢ်သီလၢအသးကံၢ်ပူၤ, ဒီးယကကွဲးအီၤလၢအသးအလိၤ.
+
+Line 128  [G1] Check: Sentence has no closing word
+   Found:    တၢ်အဲၣ်အပူၤ
+   Expected: statement: လီၤ · negative: ဘၣ် · what/who/how question: လဲၣ် · yes/no question: ဧါ · command: တက့ၢ် · don't: တဂ့ၤ · already done: လံ
+   Sentence: ဒီးတချုးအက့ၤထီၣ်ဆူမူခိၣ်ဒံးဘၣ်, ထဲတစိၢ်ဖိန့ၣ်, အစံးဖျါထီၣ်ဝဲဒၣ်, ယတိၢ်န့ၢ်ယပၢ်အတၢ်မၤလိာ်တဖၣ်, ဒီးယအိၣ်ယဆိးလၢအတၢ်အဲၣ်အပူၤ.
+
+Line 134  [G2] Likely error: Negative တ has no ဘၣ်
+   Found:    ပတနာ်
+   Expected: တ + verb … ဘၣ်
+   Sentence: ဖဲပတနာ်ပဂံၢ်ပဘါဒၣ်ဝဲလၢၤအခါ, မ်ပနာ်ပပှၤပှ့ၤက့ၤပှၤအစိကမီၤတက့ၢ်, ဒီးပကစံးထီၣ်ပတြၢၤအီၤ, ပှၤလၢအမ့ၢ်ပမဲာ်အတၢ်အုၣ်က့ၤခီၣ်က့ၤန့ၣ်လီၤ.
+
+Line 141  [G1] Check: Sentence has no closing word
+   Found:    ပံးမုၢ်အသိး
+   Expected: statement: လီၤ · negative: ဘၣ် · what/who/how question: လဲၣ် · yes/no question: ဧါ · command: တက့ၢ် · don't: တဂ့ၤ · already done: လံ
+   Sentence: ကမူထီၣ်ဒ်ဘုဧိၤဟုဧိၤအသိး, ဒီးဒိၣ်ထီၣ်ဒ်စပံးမုၢ်အသိး.
+
+Line 141  [G1] Check: Sentence has no closing word
+   Found:    ဖီခိၣ်အသိး
+   Expected: statement: လီၤ · negative: ဘၣ် · what/who/how question: လဲၣ် · yes/no question: ဧါ · command: တက့ၢ် · don't: တဂ့ၤ · already done: လံ
+   Sentence: ကဟဲလီၤဒ်တၢ်စူၤလၢတၢ်ကူးအသးအလီၢ်အဖီခိၣ်အသိး.
+
+Line 154  [G9] Likely error: Words after the verb are in the wrong order
+   Found:    ဝဲက့ၤ
+   Expected: က့ၤဝဲ
+   Sentence: အဝဲက့ၤထီၣ်ဆူမူခိၣ်, ဒီးအိၣ်ဒီးပှၤကညီအက့ၢ်အဂီၤဒံးလီၤ.
+
+Line 156  [G1] Check: Sentence has no closing word
+   Found:    အဃိစ့ၢ်ကီး
+   Expected: statement: လီၤ · negative: ဘၣ် · what/who/how question: လဲၣ် · yes/no question: ဧါ · command: တက့ၢ် · don't: တဂ့ၤ · already done: လံ
+   Sentence: အဂ့ၢ်ဒ်အံၤ, လၢအတၢ်ဘါထုကဖၣ်လၢခံကတၢၢ်အပူၤ, ဖဲအပျဲၢ်အဘီၣ်တဖုလၢအစှၤအိၣ်ဝးတရံးအီၤန့ၣ်, အဝဲစံးဝဲဒၣ်, ယတဃ့ဘၣ်ထဲအဝဲသ့ၣ်အဂီၢ်ဧိၤဘၣ်, မ့ၢ်ပှၤလၢအစူၢ်က့ၤနာ်က့ၤယၤလၢအဝဲသ့ၣ်အကလုၢ်အကထါအဃိစ့ၢ်ကီး.
+
+Line 157  [G6] Check: Place or reason word has no လၢ / ဆူ / ဖဲ before it
+   Found:    ခရံာ်အပူၤ
+   Expected: လၢ (in, on, from), ဆူ (to, into) or ဖဲ (at) … အပူၤ
+   Sentence: ဒီးဒ်န့ၣ်, ဖဲပအဲၣ်အီၤ, ဒီးအိၣ်ဆိးလၢအပူၤန့ၣ်, ပကဒိၣ်ထီၣ်အါထီၣ်လၢတၢ်ခဲလၢာ်ဆူအဝဲဒၣ်လၢအမ့ၢ်တၢ်အခိၣ်အပူၤ, ဒ်ပစံးတၢ်အသိး, ခရံာ်အပူၤလီၤ.
+
+Line 160  [G7] Check: ဒ် (like / as) has no အသိး
+   Found:    ဒ်တၢ်မၤလၢအဒုး
+   Expected: ဒ် … အသိး (like …) / ဒ်သိး … (so that …)
+   Sentence: ပှၤလၢအအဲၣ်လီၤသးတဖၣ်, ပာ်တၢ်မၤစၢၤပှၤလၢအအိၣ်ဒီးတၢ်ကီတၢ်ခဲ, ဒီးပှၤလၢအဆံးန့ၢ်အဝဲသ့ၣ်လၢအလုၢ်အလၢ်, ဒီးအလီၢ်အလၤကိးမံၤဒဲးန့ၣ်, ဒ်တၢ်မၤလၢအဒုးမဲာ်ဆှးအီၤလီၤ.
+
+Line 163  [G16] Likely error: နီတ… (not even one) has no negative
+   Found:    နီတဘျီ
+   Expected: နီတ… needs တ … ဘၣ် or တဂ့ၤ in the same sentence
+   Sentence: မ့မ့ၢ်အဝဲကျဲးစၢးမၤတၢ်ထီဘိ, လၢအသးဆူၣ်, ဒီးတလီၤဘှံးလီၤဘှါနီတဘျီ, လၢတၢ်အုၣ်က့ၤခီၣ်က့ၤပှၤကညီလၢအဟါမၢ်တဖၣ်အဂီၢ်လီၤ.
+
+Line 170  [G2] Likely error: Negative တ has no ဘၣ်
+   Found:    ,တသ့
+   Expected: တ + verb … ဘၣ်
+   Sentence: မ့ၢ်လၢပကမၤစၢၤ, ဒီးဒုးဆိၣ်ဂ့ၤပှၤလၢအလိၣ်ဘၣ်တၢ်မၤစၢၤလၢပဟ့ၣ်အီၤသ့န့ၣ်, တသ့ဖဲပသ့လီၤ.
+
+Line 170  [G9] Likely error: Words after the verb are in the wrong order
+   Found:    အီၤတ့ၢ်
+   Expected: တ့ၢ်အီၤ
+   Sentence: ဒီးတၢ်စိတၢ်ကမီၤလၢအအိၣ်ဒီးအီၤတ့ၢ်ဒၣ်လဲာ်, ကလီၤမၢ်ကွံာ်ဝဲစ့ၢ်ကီးလီၤ.
+
+Line 173  [G6] Check: Place or reason word has no လၢ / ဆူ / ဖဲ before it
+   Found:    ဖိဃီဖိအကျါ
+   Expected: လၢ (in, on, from), ဆူ (to, into) or ဖဲ (at) … အကျါ
+   Sentence: ဒီးမ့ၢ်ပမူအဒါအိၣ်လၢပဟံၣ်ပူၤဒီး, ပတလိၣ်ဟးထီၣ်ကွံာ်ပဟံၣ်ဖိဃီဖိအကျါဆံးဆံးဖိန့ၣ်ဒၣ်လဲာ်ဘၣ်.
+
+Line 182  [G1] Check: Sentence has no closing word
+   Found:    ဝဲသိၣ်လိပှၤ
+   Expected: statement: လီၤ · negative: ဘၣ် · what/who/how question: လဲၣ် · yes/no question: ဧါ · command: တက့ၢ် · don't: တဂ့ၤ · already done: လံ
+   Sentence: ကစၢၢ်ကလိ, နီၣ်ဧိၤမံၤဧိၤ, ဒီးမူကပိာ်လိၤန့ၣ်ဒုးသ့ၣ်နီၣ်ထီၣ်က့ၤပှၤလၢတၢ်မ့ၢ်တၢ်တီလၢအဝဲသိၣ်လိပှၤ.
+
+Line 187  [G7] Check: ဒ် (like / as) has no အသိး
+   Found:    ဒ်အမ့ၢ်ကစၢ်ယွၤ
+   Expected: ဒ် … အသိး (like …) / ဒ်သိး … (so that …)
+   Sentence: အဝဲကွၢ်ထီၣ်ကစၢၢ်ကလိ, ထံကျိထံကွာ်ဒီးပီၣ်လဲၣ်ပီၣ်တြီၤဒ်အမ့ၢ်ကစၢ်ယွၤအတၢ်ဒုးနဲၣ်ပှၤကညီလၢအတၢ်အဲၣ်တၢ်ကွံန့ၣ်လီၤ.
+
+Line 189  [G7] Check: ဒ် (like / as) has no အသိး
+   Found:    ဒ်အစံးဘၣ်တဲဘၣ်
+   Expected: ဒ် … အသိး (like …) / ဒ်သိး … (so that …)
+   Sentence: ခဲအံၤအဝဲဒုးနဲၣ်ဖျါထီၣ်န့ၢ်ပှၤအသကဲာ်ပဝးဒ်အစံးဘၣ်တဲဘၣ်ပှၤလၢအမၤပှၤဂီၢ်မုၢ်တဖၣ်ဒ်လဲၣ်ဒ်လဲၣ်န့ၣ်လီၤ.
+
+Line 196  [G2] Likely error: Negative တ has no ဘၣ်
+   Found:    လၢတအိၣ်
+   Expected: တ + verb … ဘၣ်
+   Sentence: တၢ်မၤလိလံာ်စီဆှံန့ၣ်ကမၤစၢၤဝဲပှၤလၢအတၢ်အိၣ်မူလၢတအိၣ်ဒီးတၢ်တိာ်ပာ်တဖၣ်န့ၣ်လီၤ.
+
+Line 198  [G6] Check: Place or reason word has no လၢ / ဆူ / ဖဲ before it
+   Found:    ခူၣ်ဟီၣ်ခိၣ်အပူၤ
+   Expected: လၢ (in, on, from), ဆူ (to, into) or ဖဲ (at) … အပူၤ
+   Sentence: ပှၤခူၣ်လၢၢ်တဂၤခူၣ်ဟီၣ်ခိၣ်အပူၤယိာ်မးဒ်သိးအကထံၣ်န့ၢ်ထူလီၤ.
+
+Line 229  [G1] Check: Sentence has no closing word
+   Found:    ဂီၢ်အဃိန့ၣ်
+   Expected: statement: လီၤ · negative: ဘၣ် · what/who/how question: လဲၣ် · yes/no question: ဧါ · command: တက့ၢ် · don't: တဂ့ၤ · already done: လံ
+   Sentence: ပကြၢးစံးပတြၢၤကစၢ်ယွၤအါထီၣ်လၢ, အတၢ်လီၤလးလၢပှၤကညီဖိအဂီၢ်အဃိန့ၣ်.
+
+Line 236  [G7] Check: ဒ် (like / as) has no အသိး
+   Found:    ဒ်အဝဲစံးဝဲကမၤ
+   Expected: ဒ် … အသိး (like …) / ဒ်သိး … (so that …)
+   Sentence: ပသ့ၣ်ညါလၢအကလုၢ်ကထါမ့ၢ်တၢ်မ့ၢ်တၢ်တီလၢအမၤတ့ၢ်အသး, ဒ်အဝဲစံးဝဲကမၤအသးအဃိန့ၣ်လီၤ.
+
+Line 249  [G2] Likely error: Negative တ has no ဘၣ်
+   Found:    ပတနာ်
+   Expected: တ + verb … ဘၣ်
+   Sentence: ထဲန့ၣ်မးပကနၢ်ပၢၢ်မၤတၢ်လၢပတနာ်ဒီးသးဒ့ဒီတဖၣ်န့ၣ်သ့ဝဲလီၤ.
+
+Line 255  [G1] Check: Sentence has no closing word
+   Found:    နမၢလီၤယၤ
+   Expected: statement: လီၤ · negative: ဘၣ် · what/who/how question: လဲၣ် · yes/no question: ဧါ · command: တက့ၢ် · don't: တဂ့ၤ · already done: လံ
+   Sentence: ဒ်နအိၣ်လၢယပူၤ, ဒီးယအိၣ်လၢနပူၤအသိး, ဒ်သိးဟီၣ်ခိၣ်ကသ့ၣ်ညါလၢနမၢလီၤယၤ.
+
+Line 264  [G1] Check: Sentence has no closing word
+   Found:    သ့ၣ်ဖးဝဲသၢၣ်
+   Expected: statement: လီၤ · negative: ဘၣ် · what/who/how question: လဲၣ် · yes/no question: ဧါ · command: တက့ၢ် · don't: တဂ့ၤ · already done: လံ
+   Sentence: ဖိတဖၣ်မ့ၢ်သးဒ့ဒီအတၢ်အဲၣ်ဒီးအသးကသ့ၣ်ဖးဝဲသၢၣ်.
+
+Line 273  [G7] Check: ဒ် (like / as) has no အသိး
+   Found:    ဒ်အဝဲမ့ၢ်ပှၤလၢ
+   Expected: ဒ် … အသိး (like …) / ဒ်သိး … (so that …)
+   Sentence: ပတစံးကတိၤတၢ်ဒ်အဝဲမ့ၢ်ပှၤလၢအမၤစၢၤပှၤသ့တထံၣ်ဃီတထံၣ်ဃီန့ၣ်ဘၣ်.
+
+Line 274  [G5] Check: သုတ (must not / lest) has no တဂ့ၤ
+   Found:    ဒ်သိးအသုတ
+   Expected: သုတ + verb … တဂ့ၤ
+   Sentence: တၢ်ဘၣ်ယိၣ်တြီဃာ်အီၤဒ်သိးအသုတထံၣ်တၢ်လၢအဝဲသ့ၣ်ကြၢးစံးဘျုးစံးဖှိၣ်ဘၣ်န့ၣ်လီၤ.
+
+Line 275  [G2] Likely error: Negative တ has no ဘၣ်
+   Found:    အတမၤ
+   Expected: တ + verb … ဘၣ်
+   Sentence: ပမ့ၢ်ပျဲအကျဲဒီးတၢ်လၢအတမၤမုာ်ပသးန့ၣ်ကအိၣ်ဒၣ်ထီဘိလီၤ.
