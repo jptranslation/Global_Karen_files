@@ -204,6 +204,7 @@ Project notes: the notes file in the [Project folder] (see Part 0), if there is 
 Bible file being corrected to match the KJV: "[Shared folder]\Karen_Bible\KJV_Karen_Bible.txt" (#check1 only)
 A number after a task is a line number in the working file. Check the paragraph on that line, together with its English source.
 If the English source or the Karen text is missing, ask for it before proceeding.
+Backup files: always ask before making a backup file. Never create a backup or extra copy of any file (for example a .bak file, a "_before_..." copy, or a dated copy) unless the user says yes first. When asking, name the file to be backed up, the name and folder of the backup, and why. If the user says no, or does not answer, go on without a backup. This applies to every task, to the working file, the glossary, the Bible files and the notes file. (Creating the Output file described in Part 0 is not a backup and needs no question.)
 B. Evaluation standards (#check, #check1)
 Critically evaluate the translation against the English and the standards below. It may have been produced with AI assistance. Do not praise the work; flag anything unnatural, machine-like, or inconsistent.
 Check against:
