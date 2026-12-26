@@ -2268,3 +2268,5 @@ thick = တီၣ်  Note: Added by the translator (Daniel & Revelation, line 4
 squares = တၢ်​လၢ​အ​အိၣ်​ဒီး​အ​က​ပၤ​လွံၢ်​က​ပၤ​တုၤ​သိး​လိာ်​အ​သး​ဒီး​အ​နၢၣ်​ဘျၢ  (also: လွံၢ်​နၢၣ်)  Note: Added by the translator (Daniel & Revelation, line 41).
 angle = တၢ်​အ​နၢၣ်  Note: Added by the translator (Daniel & Revelation, line 41).
 ornament = တၢ်​က​ယၢ​က​ယဲ  Note: Added by the translator (Daniel & Revelation, line 41).
+rating = ပ​တီၢ်  Note: Added by the translator (Karen_Word_Interface_Labels.csv, odTip).
+internet = အ့​ထၢၣ်​နဲး  Note: Added by the translator (Karen_Word_Interface_Labels.csv, u1AskT).
